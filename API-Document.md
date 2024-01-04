@@ -1,4 +1,4 @@
-[api link](https://docs.google.com/spreadsheets/d/1L_vJWQZb5KWjqKHRSzGEydmDNqMT16T0DFznc2oGmrc/edit?usp=sharing)
+[API Document](https://docs.google.com/spreadsheets/d/1L_vJWQZb5KWjqKHRSzGEydmDNqMT16T0DFznc2oGmrc/edit?usp=sharing)
 
 1차적으로 간략히 엑셀에 정리하였습니다.
 
